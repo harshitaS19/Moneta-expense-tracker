@@ -26,8 +26,7 @@ const Landing = () => {
         </div>
         <div className="hidden md:flex items-center gap-8 text-sm text-gray-300">
           <a href="#features" className="hover:text-white transition-colors">Features</a>
-          {/* <a href="#pricing" className="hover:text-white transition-colors">Pricing</a>
-          <a href="#about" className="hover:text-white transition-colors">About</a> */}
+          
           <Link to="/login" className="hover:text-white transition-colors">Login</Link>
         </div>
         <Link
@@ -170,12 +169,7 @@ const Landing = () => {
             <div className="w-6 h-6 rounded-md bg-brand-gradient flex items-center justify-center font-bold text-[10px]">M+</div>
             Moneta &copy; {new Date().getFullYear()} Moneta Financial. All rights reserved.
           </div>
-          {/* <div className="flex items-center gap-6 text-sm text-gray-500">
-            <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
-            <a href="#" className="hover:text-white transition-colors">Security</a>
-            <a href="#" className="hover:text-white transition-colors">Contact Us</a>
-          </div> */}
+          
         </div>
       </footer>
     </div>
